@@ -361,3 +361,63 @@
 .about__image img {
   height: auto;
 }
+
+/* ==================================================
+   FOTO DO JOÃO (seção 02)
+   O recorte da foto encosta nas bordas da tela: embaixo
+   (fim do verde) e na direita (onde o braço é cortado).
+   A foto aparece inteira na tela e o A001 fica por cima.
+   ================================================== */
+.intro {
+  position: relative;
+  overflow: hidden;
+}
+
+.intro__grid {
+  padding-bottom: 0;
+}
+
+.intro__image {
+  margin: 0;
+  line-height: 0;
+}
+
+.intro__image figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 18px;
+  margin: 0;
+  line-height: 1;
+}
+
+@media (min-width: 768px) {
+  .intro__image {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    max-width: none;
+    height: min(100%, calc(100vh - var(--header-height) - 40px));
+    height: min(100%, calc(100svh - var(--header-height) - 40px));
+  }
+
+  .intro__image img {
+    width: auto;
+    height: 100%;
+    max-width: 52vw;
+    object-fit: contain;
+    object-position: right bottom;
+  }
+}
+
+@media (max-width: 767px) {
+  .intro__image {
+    justify-self: end;
+    width: calc(100% + var(--page-padding));
+    max-width: none;
+    margin-right: calc(-1 * var(--page-padding));
+  }
+
+  .intro__image img {
+    width: 100%;
+  }
+}
