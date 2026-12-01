@@ -73,3 +73,23 @@ document.addEventListener("DOMContentLoaded", () => {
     video.addEventListener("click", handleClick);
   });
 });
+
+/*
+  Foto da seção 02 (computador): o topo da foto fica
+  alinhado com o topo do nome "JOÃO".
+*/
+(() => {
+  const section = document.querySelector(".intro");
+  const title = document.querySelector(".display-title--intro");
+  if (!section || !title) return;
+
+  const align = () => {
+    const top = title.getBoundingClientRect().top - section.getBoundingClientRect().top;
+    section.style.setProperty("--intro-photo-top", Math.max(0, Math.round(top)) + "px");
+  };
+
+  align();
+  window.addEventListener("load", align);
+  window.addEventListener("resize", align);
+  if (document.fonts) document.fonts.ready.then(align);
+})();

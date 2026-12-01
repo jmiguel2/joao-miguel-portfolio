@@ -396,14 +396,14 @@
     right: 0;
     bottom: 0;
     max-width: none;
-    height: min(100%, calc(100vh - var(--header-height) - 24px));
-    height: min(100%, calc(100svh - var(--header-height) - 24px));
+    top: var(--intro-photo-top, 80px);
+    height: auto;
   }
 
   .intro__image img {
     width: auto;
     height: 100%;
-    max-width: 55vw;
+    max-width: 58vw;
     object-fit: contain;
     object-position: right bottom;
   }
