@@ -1,22 +1,10 @@
-# João Miguel — Portfólio
+# João Miguel — Portfólio (v3)
 
-Primeira implementação baseada no Manual Técnico de Design do portfólio.
+Site estático: HTML + CSS + JS (GSAP e ScrollTrigger em `js/vendor`).
 
-## Estrutura
-
-- `index.html` — conteúdo e estrutura
-- `css/` — reset, tokens, base, componentes, seções e responsividade
-- `js/main.js` — menu mobile e reprodução dos vídeos
-- `assets/images/` — imagens
-- `assets/videos/` — vídeos
-
-## Assets esperados
-
-Adicionar os arquivos reais nos caminhos usados pelo `index.html`.
-
-A implementação não inventa arquivos de mídia: os nomes são placeholders estruturais para serem substituídos pelos arquivos finais.
-
-## Pontos pendentes
-
-- Arquivos reais de fotos e vídeos
-- Ajustes finos de medidas após comparação com o site Canva
+- `index.html` — estrutura e textos
+- `css/style.css` — estilos (preto como base, oliva no Sobre, terracota como destaque)
+- `js/site.js` — abertura, timecode, filtro, grade justificada, player e animações
+- `assets/hero` — abertura (trechos do Connect Conference 2k26)
+- `assets/videos` e `assets/posters` — trabalhos, recodificados para web
+- `assets/fonts` — Anton, Inter e Space Mono hospedadas no próprio site

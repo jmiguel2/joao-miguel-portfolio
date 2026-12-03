@@ -3,418 +3,263 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio audiovisual de João Miguel — Videomaker, Editor e Motion Designer.">
-  <title>João Miguel — Portfólio</title>
+  <title>João Miguel — Videomaker · Editor · Motion Designer</title>
+  <meta name="description" content="Antes do REC, eu penso na história. Vídeo institucional, Reels, edição e motion design no Rio de Janeiro.">
+  <meta name="theme-color" content="#14150F">
+  <link rel="icon" href="favicon.ico" sizes="any">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="João Miguel">
+  <meta property="og:title" content="João Miguel — Videomaker · Editor · Motion Designer">
+  <meta property="og:description" content="Antes do REC, eu penso na história. Portfólio audiovisual de João Miguel, no Rio de Janeiro.">
+  <meta property="og:image" content="https://joao-miguel-portfolio.vercel.app/assets/brand/og-image.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="stylesheet" href="css/reset.css?v=2">
-  <link rel="stylesheet" href="css/variables.css?v=2">
-  <link rel="stylesheet" href="css/base.css?v=2">
-  <link rel="stylesheet" href="css/components.css?v=2">
-  <link rel="stylesheet" href="css/sections.css?v=2">
-  <link rel="stylesheet" href="css/responsive.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 
 <body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-header__brand" href="#inicio" aria-label="João Miguel — início">JOÃO MIGUEL</a>
+  <a class="skip" href="#trabalhos">Pular para os trabalhos</a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
-        <span>MENU</span>
-      </button>
-
-      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
-        <a href="#inicio">Início</a>
-        <a href="#joao">João Miguel</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#motion">Motion</a>
-        <a href="#edicao">Edição</a>
-        <a href="#outros">Outros Trabalhos</a>
+  <header class="header" id="topo">
+    <div class="header__inner">
+      <a class="brand" href="#inicio" aria-label="João Miguel — início">JOÃO MIGUEL</a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#trabalhos">Trabalhos</a>
         <a href="#sobre">Sobre</a>
-        <a href="#servicos">Serviços</a>
         <a href="#contato">Contato</a>
       </nav>
+      <a class="btn btn--ghost btn--sm" href="https://api.whatsapp.com/send/?phone=5521985372905&amp;text=Oi%2C+Jo%C3%A3o%21+Vi+seu+portf%C3%B3lio+e+quero+conversar+sobre+um+projeto.&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer"><span class="dot" aria-hidden="true"></span>WhatsApp</a>
     </div>
   </header>
 
   <main>
-    <!-- 01 — CAPA -->
-    <section class="hero" id="inicio" aria-label="Capa">
-      <div class="hero__media">
-        <img src="assets/images/cover/cover.png" alt="Imagem de capa do portfólio de João Miguel">
-      </div>
+    <!-- ABERTURA -->
+    <section class="hero" id="inicio" aria-label="Abertura">
+      <video class="hero__video" autoplay muted loop playsinline preload="auto"
+        poster="assets/hero/abertura-v3-poster.jpg"
+        data-desktop="assets/hero/abertura-v3.mp4"
+        data-mobile="assets/hero/abertura-v3-mobile.mp4"
+        data-poster-mobile="assets/hero/abertura-v3-mobile-poster.jpg" aria-hidden="true"></video>
+      <div class="hero__shade" aria-hidden="true"></div>
 
-      <div class="hero__overlay"></div>
+      <div class="hero__inner wrap">
+        <p class="slate mono" aria-hidden="true">
+          <span class="rec"><span class="rec__dot"></span>REC</span>
+          <span>A001</span>
+          <span class="tc" data-timecode>00:00:00:00</span>
+        </p>
 
-      <div class="hero__technical hero__technical--top">
-        <span class="rec-indicator"><span class="rec-indicator__dot"></span> REC</span>
-        <span>A001</span>
-      </div>
+        <h1 class="hero__title">
+          <span class="mask"><span>ANTES DO REC,</span></span>
+          <span class="mask"><span>EU PENSO NA</span></span>
+          <span class="mask"><span>HISTÓRIA<span class="accent">.</span></span></span>
+        </h1>
 
-      <h1 class="hero__title">PORTFÓLIO</h1>
-
-      <div class="hero__portrait">
-        <img src="assets/images/cover/portrait.png" alt="João Miguel">
-      </div>
-
-      <div class="hero__technical hero__technical--bottom">
-        <span>JOÃO MIGUEL</span>
-        <span>VIDEOMAKER · EDITOR · MOTION DESIGNER</span>
+        <div class="hero__foot" data-hero-foot>
+          <p class="hero__roles">Videomaker · Editor · Motion Designer — Rio de Janeiro</p>
+          <a class="btn btn--light" href="#trabalhos">Ver trabalhos <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
     </section>
 
-    <!-- 02 — JOÃO MIGUEL -->
-    <section class="intro section-olive" id="joao">
-      <div class="container intro__grid">
-        <div class="intro__content">
-          <p class="technical-label">VIDEOMAKER · EDITOR · MOTION DESIGNER</p>
-          <h2 class="display-title display-title--intro" aria-label="João Miguel">JO<span class="name-letter-a">A<span class="name-tilde" aria-hidden="true">~</span></span>O<br>MIGUEL</h2>
-          <p class="intro__quote">Antes do REC, eu penso na história.</p>
-          <p class="body-copy">Cada vídeo começa antes do REC.</p>
-          <a class="button button--dark" href="#projetos">VER PROJETOS ↓</a>
-        </div>
+    <!-- CLIENTES -->
+    <section class="clients" aria-label="Clientes">
+      <div class="wrap clients__inner">
+        <p class="label mono">Clientes</p>
+        <ul class="clients__list">
+          <li>BEP Advocacia</li>
+          <li>Click no Lar</li>
+          <li>Pr. Márcio Barbosa</li>
+          <li>ADVEC Recreio</li>
+        </ul>
+      </div>
+    </section>
 
-        <figure class="intro__image">
-          <img src="assets/images/joao/joao.png?v=3" alt="João Miguel" width="1024" height="1100" loading="lazy" decoding="async">
-          <figcaption>A001</figcaption>
+    <!-- 01 — TRABALHOS -->
+    <section class="works" id="trabalhos">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="label mono">01 — Trabalhos</p>
+          <h2 class="section-title"><span class="mask"><span>TRABALHOS</span></span><span class="mask"><span>SELECIONADOS</span></span></h2>
+        </header>
+
+        <!-- Caso 01 -->
+        <article class="case" data-reveal>
+          <div class="case__text">
+            <p class="case__num mono">01 / 04</p>
+            <h3 class="case__title">BEP<br>ADVOCACIA</h3>
+            <p class="case__line">Apresentar um escritório jurídico com seriedade, sem parecer frio.</p>
+            <p class="case__meta mono">Roteiro · Motion · Edição</p>
+            <p class="case__meta case__meta--dim mono">Vídeo institucional e Reels</p>
+          </div>
+          <div class="case__media case__media--duo">
+            <button class="phone" type="button" data-open="assets/videos/bep-quem-somos.mp4" aria-label="Assistir BEP Advocacia — Quem Somos">
+              <video muted playsinline loop preload="none" poster="assets/posters/bep-quem-somos.jpg" data-src="assets/videos/bep-quem-somos.mp4"></video>
+              <span class="phone__tag mono">Quem Somos</span>
+            </button>
+            <button class="phone phone--offset" type="button" data-open="assets/videos/abono-reels.mp4" aria-label="Assistir Reels Abono de Permanência">
+              <video muted playsinline loop preload="none" poster="assets/posters/abono-reels.jpg" data-src="assets/videos/abono-reels.mp4"></video>
+              <span class="phone__tag mono">Reels · Abono de Permanência</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Caso 02 -->
+        <article class="case" data-reveal>
+          <div class="case__text">
+            <p class="case__num mono">02 / 04</p>
+            <h3 class="case__title">ATÉ<br>SERMOS UM</h3>
+            <p class="case__line">Filme feito para uma conferência: por que somos um, contado através dos mártires que se sacrificaram por essa ideia.</p>
+            <p class="case__meta mono">Concepção · Direção visual · Motion</p>
+            <p class="case__meta case__meta--dim mono">Filme autoral</p>
+          </div>
+          <div class="case__media case__media--solo">
+            <button class="phone" type="button" data-open="assets/videos/ate-sermos-um.mp4" aria-label="Assistir Até Sermos Um">
+              <video muted playsinline loop preload="none" poster="assets/posters/ate-sermos-um.jpg" data-src="assets/videos/ate-sermos-um.mp4"></video>
+            </button>
+          </div>
+        </article>
+
+        <!-- Caso 03 -->
+        <article class="case" data-reveal>
+          <div class="case__text">
+            <p class="case__num mono">03 / 04</p>
+            <h3 class="case__title">CLICK<br>NO LAR</h3>
+            <p class="case__line">Fazer o produto parecer desejável em poucos segundos.</p>
+            <p class="case__meta mono">Captação · Edição · Ritmo de anúncio</p>
+            <p class="case__meta case__meta--dim mono">Peças curtas para Instagram e tráfego pago</p>
+          </div>
+          <div class="case__media case__media--duo">
+            <button class="phone" type="button" data-open="assets/videos/xicaras.mp4" aria-label="Assistir Click no Lar — Xícaras">
+              <video muted playsinline loop preload="none" poster="assets/posters/xicaras.jpg" data-src="assets/videos/xicaras.mp4"></video>
+              <span class="phone__tag mono">Xícaras</span>
+            </button>
+            <button class="phone phone--offset" type="button" data-open="assets/videos/moto.mp4" aria-label="Assistir Click no Lar — Moto elétrica">
+              <video muted playsinline loop preload="none" poster="assets/posters/moto.jpg" data-src="assets/videos/moto.mp4"></video>
+              <span class="phone__tag mono">Moto elétrica</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Caso 04 -->
+        <article class="case case--wide" data-reveal>
+          <div class="case__text">
+            <p class="case__num mono">04 / 04</p>
+            <h3 class="case__title">PR. MÁRCIO<br>BARBOSA — LEGO</h3>
+            <p class="case__line">Transformar uma pregação em algo que prenda quem rola o feed.</p>
+            <p class="case__meta mono">Direção de arte · Animação</p>
+            <p class="case__meta case__meta--dim mono">Reel autoral sobre o áudio original</p>
+          </div>
+          <div class="case__media">
+            <button class="screen" type="button" data-open="assets/videos/lego.mp4" aria-label="Assistir Pr. Márcio Barbosa — LEGO">
+              <video muted playsinline loop preload="none" poster="assets/posters/lego.jpg" data-src="assets/videos/lego.mp4"></video>
+            </button>
+          </div>
+        </article>
+
+        <!-- ARQUIVO -->
+        <div class="archive">
+          <div class="archive__head" data-reveal>
+            <h3 class="archive__title">ARQUIVO</h3>
+            <div class="filters mono" role="group" aria-label="Filtrar trabalhos">
+              <button type="button" class="is-active" data-filter="todos" aria-pressed="true">Todos</button>
+              <button type="button" data-filter="institucional" aria-pressed="false">Institucional</button>
+              <button type="button" data-filter="motion" aria-pressed="false">Motion</button>
+              <button type="button" data-filter="edicao" aria-pressed="false">Edição</button>
+              <button type="button" data-filter="eventos" aria-pressed="false">Eventos</button>
+              <button type="button" data-filter="musica" aria-pressed="false">Música</button>
+            </div>
+          </div>
+
+          <ul class="grid" data-grid>
+            <li class="tile" data-cat="institucional" style="--r:.5625"><button type="button" data-open="assets/videos/bep-quem-somos.mp4"><video muted playsinline loop preload="none" poster="assets/posters/bep-quem-somos.jpg" data-src="assets/videos/bep-quem-somos.mp4"></video><span class="tile__cap"><b>BEP Advocacia — Quem Somos</b><i class="mono">Institucional</i></span></button></li>
+            <li class="tile" data-cat="institucional" style="--r:.5625"><button type="button" data-open="assets/videos/abono-reels.mp4"><video muted playsinline loop preload="none" poster="assets/posters/abono-reels.jpg" data-src="assets/videos/abono-reels.mp4"></video><span class="tile__cap"><b>Abono de Permanência — Reels</b><i class="mono">Institucional</i></span></button></li>
+            <li class="tile" data-cat="institucional" style="--r:.5625"><button type="button" data-open="assets/videos/xicaras.mp4"><video muted playsinline loop preload="none" poster="assets/posters/xicaras.jpg" data-src="assets/videos/xicaras.mp4"></video><span class="tile__cap"><b>Click no Lar — Xícaras</b><i class="mono">Institucional</i></span></button></li>
+            <li class="tile" data-cat="institucional" style="--r:.5625"><button type="button" data-open="assets/videos/moto.mp4"><video muted playsinline loop preload="none" poster="assets/posters/moto.jpg" data-src="assets/videos/moto.mp4"></video><span class="tile__cap"><b>Click no Lar — Moto elétrica</b><i class="mono">Institucional</i></span></button></li>
+            <li class="tile" data-cat="motion" style="--r:1.7778"><button type="button" data-open="assets/videos/lego.mp4"><video muted playsinline loop preload="none" poster="assets/posters/lego.jpg" data-src="assets/videos/lego.mp4"></video><span class="tile__cap"><b>Pr. Márcio Barbosa — LEGO</b><i class="mono">Motion</i></span></button></li>
+            <li class="tile" data-cat="motion" style="--r:.5625"><button type="button" data-open="assets/videos/ate-sermos-um.mp4"><video muted playsinline loop preload="none" poster="assets/posters/ate-sermos-um.jpg" data-src="assets/videos/ate-sermos-um.mp4"></video><span class="tile__cap"><b>Até Sermos Um</b><i class="mono">Motion</i></span></button></li>
+            <li class="tile" data-cat="edicao" style="--r:.5625"><button type="button" data-open="assets/videos/submersos.mp4"><video muted playsinline loop preload="none" poster="assets/posters/submersos.jpg" data-src="assets/videos/submersos.mp4"></video><span class="tile__cap"><b>Submersos — Anúncio</b><i class="mono">Edição</i></span></button></li>
+            <li class="tile" data-cat="edicao" style="--r:.5625"><button type="button" data-open="assets/videos/log-vs-editado.mp4"><video muted playsinline loop preload="none" poster="assets/posters/log-vs-editado.jpg" data-src="assets/videos/log-vs-editado.mp4"></video><span class="tile__cap"><b>Log vs. Editado</b><i class="mono">Edição e cor</i></span></button></li>
+            <li class="tile" data-cat="edicao" style="--r:.5625"><button type="button" data-open="assets/videos/color-reel.mp4"><video muted playsinline loop preload="none" poster="assets/posters/color-reel.jpg" data-src="assets/videos/color-reel.mp4"></video><span class="tile__cap"><b>Color Reel</b><i class="mono">Edição e cor</i></span></button></li>
+            <li class="tile" data-cat="motion" style="--r:.8"><button type="button" data-open="assets/videos/3d-imagem-video.mp4"><video muted playsinline loop preload="none" poster="assets/posters/3d-imagem-video.jpg" data-src="assets/videos/3d-imagem-video.mp4"></video><span class="tile__cap"><b>3D — Imagem em vídeo</b><i class="mono">Motion</i></span></button></li>
+            <li class="tile" data-cat="motion" style="--r:.5625"><button type="button" data-open="assets/videos/imitadores.mp4"><video muted playsinline loop preload="none" poster="assets/posters/imitadores.jpg" data-src="assets/videos/imitadores.mp4"></video><span class="tile__cap"><b>Imitadores de Cristo</b><i class="mono">Motion</i></span></button></li>
+            <li class="tile" data-cat="eventos" style="--r:1.7778"><button type="button" data-open="assets/videos/recap-connect-2k24.mp4"><video muted playsinline loop preload="none" poster="assets/posters/recap-connect-2k24.jpg" data-src="assets/videos/recap-connect-2k24.mp4"></video><span class="tile__cap"><b>Recap Connect Recreio 2k24</b><i class="mono">Eventos</i></span></button></li>
+            <li class="tile" data-cat="eventos" style="--r:1.7778"><button type="button" data-open="assets/videos/natal-advec.mp4"><video muted playsinline loop preload="none" poster="assets/posters/natal-advec.jpg" data-src="assets/videos/natal-advec.mp4"></video><span class="tile__cap"><b>Especial de Natal — ADVEC Recreio</b><i class="mono">Eventos</i></span></button></li>
+            <li class="tile" data-cat="eventos" style="--r:1.7778"><button type="button" data-open="assets/videos/connect-2k26.mp4"><video muted playsinline loop preload="none" poster="assets/posters/connect-2k26.jpg" data-src="assets/videos/connect-2k26.mp4"></video><span class="tile__cap"><b>Connect Conference 2k26</b><i class="mono">Eventos</i></span></button></li>
+            <li class="tile" data-cat="musica" style="--r:.5625"><button type="button" data-open="assets/videos/william.mp4"><video muted playsinline loop preload="none" poster="assets/posters/william.jpg" data-src="assets/videos/william.mp4"></video><span class="tile__cap"><b>William Nascimento</b><i class="mono">Música</i></span></button></li>
+            <li class="tile" data-cat="musica" style="--r:.5625"><button type="button" data-open="assets/videos/anne.mp4"><video muted playsinline loop preload="none" poster="assets/posters/anne.jpg" data-src="assets/videos/anne.mp4"></video><span class="tile__cap"><b>Anne Maciel</b><i class="mono">Música</i></span></button></li>
+            <li class="grid__fill" aria-hidden="true"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 — SOBRE -->
+    <section class="about" id="sobre">
+      <div class="wrap about__grid">
+        <figure class="about__photo">
+          <img src="assets/images/about.jpg" alt="João Miguel filmando no Rio de Janeiro" width="798" height="1052" loading="lazy" decoding="async" data-about-img>
+          <figcaption class="slate mono" aria-hidden="true"><span class="rec"><span class="rec__dot"></span>REC</span><span>A002</span></figcaption>
         </figure>
-      </div>
-    </section>
-
-    <!-- 03 — PROJETOS EM DESTAQUE -->
-    <section class="projects section-dark" id="projetos">
-      <div class="container">
-        <header class="section-header">
-          <p class="technical-label">03 TRABALHOS</p>
-          <h2 class="section-title">PROJETOS<br>EM DESTAQUE</h2>
-        </header>
-
-        <article class="project">
-          <div class="project__info">
-            <span class="project-number">01</span>
-            <span class="category-tag">MOTION · DIREÇÃO VISUAL</span>
-            <h3 class="project-title">ATÉ SERMOS UM</h3>
-          </div>
-          <div class="project__media">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/destaque-ate-sermos-um.jpg">
-                <source src="assets/videos/destaque/ate-sermos-um.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir Até Sermos Um">▶</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="project project--reverse">
-          <div class="project__info">
-            <span class="project-number">02</span>
-            <span class="category-tag">EDIÇÃO · ANIMAÇÃO</span>
-            <h3 class="project-title">PR. MARCIO BARBOSA — LEGO</h3>
-          </div>
-          <div class="project__media">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/destaque-lego-pr-marcio.jpg">
-                <source src="assets/videos/destaque/lego-pr-marcio.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir Pr. Marcio Barbosa — Lego">▶</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project__info">
-            <span class="project-number">03</span>
-            <span class="category-tag">EDIÇÃO · COLORIZAÇÃO</span>
-            <h3 class="project-title">LOG VS EDITADO</h3>
-          </div>
-          <div class="project__media project__media--split">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/destaque-log-vs-editado.jpg">
-                <source src="assets/videos/destaque/log-vs-editado.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir Log vs Editado">▶</button>
-            </div>
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/destaque-color-reel.jpg">
-                <source src="assets/videos/destaque/color-reel.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir Color Reel">▶</button>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 04 — MOTION -->
-    <section class="work-section section-dark" id="motion">
-      <div class="container">
-        <header class="section-header section-header--compact">
-          <p class="technical-label section-number--terracotta">04</p>
-          <h2 class="section-title">MOTION</h2>
-        </header>
-
-        <article class="work-row">
-          <div class="work-row__info">
-            <span class="project-number">A ·</span>
-            <h3 class="work-title">3D IMAGEM - VIDEO</h3>
-          </div>
-          <div class="work-row__media">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/motion-3d-imagem-video.jpg">
-                <source src="assets/videos/motion/3d-imagem-video.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir 3D Imagem - Video">▶</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-row work-row--reverse">
-          <div class="work-row__info">
-            <span class="project-number">B ·</span>
-            <h3 class="work-title">IMITADORES DE CRISTO</h3>
-          </div>
-          <div class="work-row__media">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/motion-imitadores-de-cristo.jpg">
-                <source src="assets/videos/motion/imitadores-de-cristo.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir Imitadores de Cristo">▶</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-row">
-          <div class="work-row__info">
-            <span class="project-number">C ·</span>
-            <h3 class="work-title">BEP ADVOCACIA — QUEM SOMOS</h3>
-          </div>
-          <div class="work-row__media">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/motion-bep-quem-somos.jpg">
-                <source src="assets/videos/motion/bep-quem-somos.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir BEP Advocacia — Quem Somos">▶</button>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 05 — EDIÇÃO -->
-    <section class="work-section section-dark" id="edicao">
-      <div class="container">
-        <header class="section-header section-header--compact">
-          <p class="technical-label">05</p>
-          <h2 class="section-title">EDIÇÃO</h2>
-        </header>
-
-        <article class="work-row">
-          <div class="work-row__info">
-            <span class="project-number">A ·</span>
-            <h3 class="work-title">SUBMERSOS — ANÚNCIO</h3>
-          </div>
-          <div class="work-row__media">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/edicao-submersos-anuncio.jpg">
-                <source src="assets/videos/edicao/submersos-anuncio.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir Submersos — Anúncio">▶</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-row work-row--reverse">
-          <div class="work-row__info">
-            <span class="project-number">B ·</span>
-            <h3 class="work-title">ABONO DE PERMANÊNCIA — REELS</h3>
-          </div>
-          <div class="work-row__media">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/edicao-abono-de-permanencia-reels.jpg">
-                <source src="assets/videos/edicao/abono-de-permanencia-reels.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir Abono de Permanência — Reels">▶</button>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-row">
-          <div class="work-row__info">
-            <span class="project-number">C ·</span>
-            <h3 class="work-title">PREGAÇÃO PR. MARCIO BARBOSA</h3>
-          </div>
-          <div class="work-row__media">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/destaque-pregacao-pr-marcio-barbosa.jpg">
-                <source src="assets/videos/destaque/pregacao-pr-marcio-barbosa.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir Pregação Pr. Marcio Barbosa">▶</button>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 06 — OUTROS TRABALHOS -->
-    <section class="other-work section-dark" id="outros">
-      <div class="container">
-        <header class="section-header">
-          <p class="technical-label section-number--terracotta">06</p>
-          <h2 class="section-title">OUTROS<br>TRABALHOS</h2>
-        </header>
-
-        <div class="work-category">
-          <div class="work-category__heading">
-            <span class="project-number">A ·</span>
-            <h3 class="work-title">MÚSICA &amp; ARTISTAS</h3>
-          </div>
-          <div class="video-grid video-grid--two">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/artistas-william-nascimento.jpg">
-                <source src="assets/videos/artistas/william-nascimento.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir trabalho de Música e Artistas 1">▶</button>
-            </div>
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/artistas-anne-maciel.jpg">
-                <source src="assets/videos/artistas/anne-maciel.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir trabalho de Música e Artistas 2">▶</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="work-category">
-          <div class="work-category__heading">
-            <span class="project-number">B ·</span>
-            <h3 class="work-title">COMERCIAL</h3>
-          </div>
-          <div class="video-grid video-grid--two">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/comercial-xicaras-click-no-lar.jpg">
-                <source src="assets/videos/comercial/xicaras-click-no-lar.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir trabalho comercial 1">▶</button>
-            </div>
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/comercial-moto-eletrica-click-no-lar.jpg">
-                <source src="assets/videos/comercial/moto-eletrica-click-no-lar.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir trabalho comercial 2">▶</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="work-category">
-          <div class="work-category__heading">
-            <span class="project-number">C ·</span>
-            <h3 class="work-title">EVENTOS</h3>
-          </div>
-          <div class="video-grid video-grid--three">
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/eventos-recap-connect-recreio-2k24.jpg">
-                <source src="assets/videos/eventos/recap-connect-recreio-2k24.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir evento 1">▶</button>
-            </div>
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/eventos-especial-de-natal-advec-recreio.jpg">
-                <source src="assets/videos/eventos/especial-de-natal-advec-recreio.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir evento 2">▶</button>
-            </div>
-            <div class="video-wrapper">
-              <video class="portfolio-video" playsinline preload="metadata" poster="assets/images/posters/eventos-connect-conference-2k26.jpg">
-                <source src="assets/videos/eventos/connect-conference-2k26.mp4" type="video/mp4">
-              </video>
-              <button class="video-play" type="button" aria-label="Reproduzir evento 3">▶</button>
-            </div>
-          </div>
+        <div class="about__text">
+          <p class="label mono">02 — Sobre</p>
+          <p class="about__statement" data-words>Sou João Miguel, videomaker, editor e motion designer no Rio de Janeiro. Antes de ligar a câmera, penso na história: o que precisa ser dito, para quem e por quê.</p>
+          <p class="about__small" data-reveal>Trabalho com empresas, profissionais liberais, marcas e artistas.</p>
+          <p class="label mono about__place" data-reveal>Rio de Janeiro — RJ</p>
         </div>
       </div>
     </section>
 
-    <!-- 07 — SOBRE -->
-    <section class="about section-olive" id="sobre">
-      <div class="container about__grid">
-        <figure class="about__image">
-          <img src="assets/images/about/about.png?v=2" alt="João Miguel no Rio de Janeiro" width="798" height="1052" loading="lazy" decoding="async">
-        </figure>
-
-        <div class="about__content">
-          <p class="technical-label">07 — SOBRE</p>
-          <h2 class="about__title">ANTES DO REC,<br>EU PENSO NA HISTÓRIA.</h2>
-          <p class="body-copy">Sou João Miguel, videomaker, editor e motion designer. Gosto de pensar na ideia antes de pensar na câmera. Meu trabalho envolve transformar conceitos, histórias e referências em imagens através de direção, edição e motion</p>
-          <p class="technical-label about__location">RIO DE JANEIRO</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 08 — SERVIÇOS -->
-    <section class="services section-cream" id="servicos">
-      <div class="container">
-        <header class="section-header section-header--light">
-          <p class="technical-label">08</p>
-          <h2 class="section-title">O QUE EU FAÇO</h2>
+    <!-- 03 — SERVIÇOS -->
+    <section class="services" id="servicos">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="label mono">03 — Serviços</p>
+          <h2 class="section-title"><span class="mask"><span>O QUE EU FAÇO</span></span></h2>
         </header>
-
-        <div class="services__grid">
-          <article class="service-item">
-            <span class="service-item__number">01</span>
-            <h3 class="service-item__title">VIDEOMAKER</h3>
-            <p class="service-item__text">Conteúdo audiovisual pensado para transformar uma ideia em imagem.</p>
-          </article>
-
-          <article class="service-item">
-            <span class="service-item__number">02</span>
-            <h3 class="service-item__title">EDIÇÃO</h3>
-            <p class="service-item__text">Montagem, ritmo e construção visual para vídeos com propósito.</p>
-          </article>
-
-          <article class="service-item">
-            <span class="service-item__number">03</span>
-            <h3 class="service-item__title">MOTION DESIGN</h3>
-            <p class="service-item__text">Elementos gráficos e movimento integrados à linguagem do projeto.</p>
-          </article>
-
-          <article class="service-item">
-            <span class="service-item__number">04</span>
-            <h3 class="service-item__title">PRODUÇÃO</h3>
-            <p class="service-item__text">Estruturação visual e acompanhamento da produção audiovisual.</p>
-          </article>
-        </div>
+        <ol class="services__list">
+          <li data-reveal><span class="mono">01</span><h3>Vídeo institucional</h3><p>Sua empresa apresentada do jeito que merece ser vista.</p></li>
+          <li data-reveal><span class="mono">02</span><h3>Reels e conteúdo</h3><p>Vídeos curtos pensados para prender, explicar e converter.</p></li>
+          <li data-reveal><span class="mono">03</span><h3>Edição e cor</h3><p>Seu material bruto virando um filme.</p></li>
+          <li data-reveal><span class="mono">04</span><h3>Motion design</h3><p>Marca, texto e ideia em movimento.</p></li>
+        </ol>
       </div>
     </section>
 
-    <!-- 09 — CONTATO -->
-    <section class="contact section-dark" id="contato">
-      <div class="container contact__inner">
-        <p class="technical-label">09 — CONTATO</p>
-        <h2 class="contact__title">TEM UM PROJETO?</h2>
-        <p class="contact__statement">ME CONTA O QUE VOCÊ<br>ESTÁ PENSANDO.</p>
-
-        <a class="button button--cream" href="https://api.whatsapp.com/send/?phone=5521985372905&amp;text=Oi+Jo%C3%A3o%2C+vi+seu+portf%C3%B3lio+e+quero+falar+sobre+um+projeto+de+&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="Falar com João Miguel pelo WhatsApp">FALAR COMIGO →</a>
-
-        <div class="contact__links">
-          <a href="https://api.whatsapp.com/send/?phone=5521985372905&amp;text=Oi+Jo%C3%A3o%2C+vi+seu+portf%C3%B3lio+e+quero+falar+sobre+um+projeto+de+&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WHATSAPP</a>
-          <a href="https://www.instagram.com/joaomiguel.videomaker/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">INSTAGRAM</a>
-          <a href="https://www.behance.net/miguelmoura14" target="_blank" rel="noopener noreferrer" aria-label="Behance">BEHANCE</a>
+    <!-- 04 — CONTATO -->
+    <section class="contact" id="contato">
+      <div class="wrap">
+        <p class="label mono">04 — Contato</p>
+        <h2 class="contact__title"><span class="mask"><span>TEM UM PROJETO</span></span><span class="mask"><span>EM MENTE<span class="accent">?</span></span></span></h2>
+        <p class="contact__text" data-reveal>Me conta o que você está pensando. Eu respondo pelo WhatsApp.</p>
+        <div class="contact__actions" data-reveal>
+          <a class="btn btn--accent" href="https://api.whatsapp.com/send/?phone=5521985372905&amp;text=Oi%2C+Jo%C3%A3o%21+Vi+seu+portf%C3%B3lio+e+quero+conversar+sobre+um+projeto.&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer">Falar no WhatsApp <span aria-hidden="true">→</span></a>
+          <nav class="contact__links mono" aria-label="Redes">
+            <a href="https://www.instagram.com/joaomiguel.videomaker/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.behance.net/miguelmoura14" target="_blank" rel="noopener noreferrer">Behance</a>
+          </nav>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer section-dark">
-    <div class="container site-footer__inner">
-      <span class="rec-indicator"><span class="rec-indicator__dot"></span> REC</span>
-      <span>JOÃO MIGUEL · A001 · 2026</span>
+  <footer class="footer">
+    <div class="wrap footer__inner mono">
+      <span class="rec"><span class="rec__dot"></span>REC</span>
+      <span>João Miguel · A001 · 2026</span>
+      <a href="#inicio">Topo ↑</a>
     </div>
   </footer>
 
-  <script src="js/main.js?v=4"></script>
+  <div class="lightbox" data-lightbox hidden>
+    <button class="lightbox__close mono" type="button" data-close aria-label="Fechar vídeo">Fechar ✕</button>
+    <video class="lightbox__video" controls playsinline></video>
+  </div>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/site.js?v=3"></script>
 </body>
 </html>
