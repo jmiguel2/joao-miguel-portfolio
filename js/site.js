@@ -37,7 +37,7 @@
     document.querySelectorAll('[data-open]').forEach(function (el) {
       var v = el.querySelector('video'); if (!v) return;
       el.addEventListener('mouseenter', function () { loadSrc(v); v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); });
-      el.addEventListener('mouseleave', function () { v.pause(); });
+      el.addEventListener('mouseleave', function () { v.pause(); v.removeAttribute('src'); v.load(); }); // volta para o pôster
     });
   }
 
@@ -58,7 +58,7 @@
   }
   document.querySelectorAll('[data-open]').forEach(function (el) {
     el.addEventListener('click', function () {
-      var v = el.querySelector('video'); if (v) v.pause();
+      var v = el.querySelector('video'); if (v) { v.pause(); v.removeAttribute('src'); v.load(); }
       openLb(el.dataset.open);
     });
   });
@@ -87,12 +87,15 @@
       if (rows.length && sum * target < W * 0.6) rows[rows.length - 1] = rows[rows.length - 1].concat(row);
       else rows.push(row);
     }
+    var maxH = W < 520 ? 420 : 560;
     rows.forEach(function (r, i) {
       var s = r.reduce(function (a, t) { return a + R(t); }, 0);
       var h = (W - gap * (r.length - 1)) / s;
-      if (i === rows.length - 1 && h > target * 1.15) h = target;
+      if (h > maxH) h = maxH; // poucos vídeos: crescem até preencher, sem estourar a tela
       r.forEach(function (t) { t.style.flex = '0 0 auto'; t.style.width = Math.floor(R(t) * h) + 'px'; });
     });
+    var cnt = document.querySelector('[data-count]');
+    if (cnt) cnt.textContent = (items.length < 10 ? '0' : '') + items.length + (items.length === 1 ? ' trabalho' : ' trabalhos');
   }
   layoutGrid();
   var rz; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(layoutGrid, 120); });
